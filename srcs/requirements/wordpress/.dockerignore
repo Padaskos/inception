@@ -1,0 +1,14 @@
+# PDFs
+*.pdf
+
+# Docs / notes
+*.txt
+*.md
+
+# Git files
+.git
+.gitignore
+
+# Secrets (never copy into images)
+secrets/
+
